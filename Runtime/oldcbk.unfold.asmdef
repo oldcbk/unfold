@@ -1,0 +1,14 @@
+{
+    "name": "oldcbk.unfold",
+    "rootNamespace": "oldcbk.Unfold",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

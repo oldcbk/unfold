@@ -1,0 +1,16 @@
+{
+    "name": "oldcbk.unfold.Editor",
+    "rootNamespace": "oldcbk.Unfold",
+    "references": [
+        "GUID:8defafb0e9d24e947bafe5620226ecf9"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
